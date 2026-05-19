@@ -34,7 +34,7 @@ This project is a clone of an Awwwards-awarded website (Site of the Day). It sho
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Prince-Elie/Spylt-awward-clone.git
+   git clone https://github.com/seven-711/Spylt-awward-clone.git
    cd Spylt-awward-clone
    ```
 
